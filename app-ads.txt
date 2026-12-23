@@ -1,1 +1,1 @@
-# Replace this comment with the exact app-ads.txt line provided by AdMob before verification.
+google.com, pub-2618819862073375, DIRECT, f08c47fec0942fa0
