@@ -38,6 +38,7 @@ button:hover{border-color:#ffc21a;color:#ffc21a}
 .overload{--c:#ffc935;--ink:#14233f;--btn:#ffd95c}
 .chick{--c:#8dcbf7;--ink:#10284a;--btn:#fff}
 .magnet{--c:#0f3f7d;--ink:#fff;--btn:#0f3f7d}
+.survivor{--c:#ff8a2b;--ink:#25103d;--btn:#fff}
 .text{max-width:760px;padding-top:28px;padding-bottom:72px}
 .text h1{font-size:clamp(34px,6vw,52px);font-weight:800;margin-bottom:14px}
 .text h2{font-size:26px;font-weight:700;color:#ffc21a;margin:34px 0 6px}
