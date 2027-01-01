@@ -1,3 +1,6 @@
-const b=document.getElementById('lang');let vi=false;try{vi=localStorage.getItem('lang')==='vi'}catch(e){}
-function update(){document.querySelectorAll('[data-lang]').forEach(e=>e.hidden=e.dataset.lang!==(vi?'vi':'en'));document.documentElement.lang=vi?'vi':'en';b.textContent=vi?'EN':'VI';b.setAttribute('aria-label',vi?'Switch to English':'Chuyển sang tiếng Việt');document.querySelectorAll('[data-en]').forEach(a=>a.textContent=vi?a.dataset.vi:a.dataset.en)}
-b.onclick=()=>{vi=!vi;try{localStorage.setItem('lang',vi?'vi':'en')}catch(e){}update()};update();
+// Language menu: every language has its own page. On the first visit to the English home page, go to the phone's language.
+const s=document.getElementById('lang');
+s.onchange=()=>{try{localStorage.setItem('lang',s.value)}catch(e){}location.href=s.value+(location.hash||'')};
+if(location.pathname==='/'&&!location.search){let c='x';try{c=localStorage.getItem('lang')}catch(e){}
+if(!c){const w=(navigator.language||'en').toLowerCase(),t=/^zh-(tw|hk|mo|hant)/.test(w)?'zh-tw':w.split('-')[0],o=[...s.options].find(x=>x.value==='/'+t+'/');
+if(o&&!document.referrer.startsWith(location.origin))location.replace(o.value+location.hash)}}

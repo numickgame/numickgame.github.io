@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://numickgame.github.io/sitemap.xml
